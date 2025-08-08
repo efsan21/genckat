@@ -1,0 +1,15 @@
+name: genckat
+description: Gençler için mahalle etkileşim ve kaynak paylaşım platformu
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  universal_io: 2.0.0
+
+flutter:
+  uses-material-design: true
+  generate: true
